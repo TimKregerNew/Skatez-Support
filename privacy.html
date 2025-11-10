@@ -30,7 +30,7 @@
                 <p>Skatez ("we," "our," or "us") respects your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.</p>
 
                 <div class="highlight">
-                    <strong>Quick Summary:</strong> We don't collect or store personal data. We only use your location locally to show nearby parks. No tracking, no analytics, no data selling.
+                    <strong>Quick Summary:</strong> We use your location locally to show nearby parks. We collect minimal analytics (crash reports, performance data) through third-party services to improve app stability. We don't collect personal data like names or emails. No data selling.
                 </div>
 
                 <h2>Information We Collect</h2>
@@ -42,7 +42,14 @@
                 <p><strong>Control:</strong> You can disable location services in iOS Settings at any time.</p>
 
                 <h3>2. Usage Data</h3>
-                <p>We do not collect usage analytics, crash reports, or any behavioral data. Firebase Analytics is NOT enabled in our app.</p>
+                <p>We collect limited usage data to improve app stability and performance:</p>
+                <ul>
+                    <li><strong>Crash reports:</strong> When the app crashes, technical details are sent to New Relic</li>
+                    <li><strong>Performance metrics:</strong> App load times, screen transitions (no personal data)</li>
+                    <li><strong>Error tracking:</strong> Failed image loads, network errors (URLs only, no personal data)</li>
+                    <li><strong>Feature usage:</strong> Which features are enabled/disabled via Statsig (no personal identification)</li>
+                </ul>
+                <p><strong>What we DON'T collect:</strong> Names, emails, search history, browsing patterns, or any personally identifiable information.</p>
 
                 <h3>3. Personal Information</h3>
                 <p>We do not collect:</p>
@@ -76,6 +83,27 @@
                 <h3>Apple Maps</h3>
                 <p>When you tap "Directions," Apple Maps opens with the park's coordinates. Apple's privacy policy applies when using Maps.</p>
                 <p>Apple Maps Privacy: <a href="https://www.apple.com/legal/privacy/" target="_blank">https://www.apple.com/legal/privacy/</a></p>
+
+                <h3>New Relic</h3>
+                <p>We use New Relic for crash reporting, performance monitoring, and error tracking. New Relic collects:</p>
+                <ul>
+                    <li>Device information (model, OS version, app version)</li>
+                    <li>Crash logs and stack traces</li>
+                    <li>Performance metrics (load times, response times)</li>
+                    <li>Custom events (e.g., failed image loads with URLs)</li>
+                </ul>
+                <p><strong>New Relic does NOT collect:</strong> Your name, email, location, or any personal identifiers.</p>
+                <p>View New Relic's Privacy Policy: <a href="https://newrelic.com/termsandconditions/privacy" target="_blank">https://newrelic.com/termsandconditions/privacy</a></p>
+
+                <h3>Statsig</h3>
+                <p>We use Statsig for feature management and A/B testing. Statsig collects:</p>
+                <ul>
+                    <li>Anonymous device identifiers</li>
+                    <li>Feature flag exposures (which features you see)</li>
+                    <li>App events (feature usage, no personal data)</li>
+                </ul>
+                <p><strong>Statsig does NOT collect:</strong> Personal information, location, or browsing history.</p>
+                <p>View Statsig's Privacy Policy: <a href="https://www.statsig.com/privacy" target="_blank">https://www.statsig.com/privacy</a></p>
 
                 <h2>Data Storage</h2>
 
@@ -112,9 +140,16 @@
                 </ul>
 
                 <h2>Data Sharing and Disclosure</h2>
-                <p><strong>We do NOT share, sell, rent, or trade your information with anyone.</strong></p>
+                <p><strong>We do NOT sell, rent, or trade your information with anyone.</strong></p>
                 
-                <p>We may disclose information only if:</p>
+                <p>We share limited technical data with service providers:</p>
+                <ul>
+                    <li><strong>New Relic:</strong> Crash reports and performance metrics (no personal data)</li>
+                    <li><strong>Statsig:</strong> Feature flag exposures and usage events (anonymous)</li>
+                    <li><strong>Firebase:</strong> App connection metadata (device type, OS version)</li>
+                </ul>
+                
+                <p>We may also disclose information if:</p>
                 <ul>
                     <li>Required by law or legal process</li>
                     <li>Necessary to protect our rights or safety</li>
@@ -180,9 +215,11 @@
                 <div class="highlight">
                     <p><strong>TL;DR:</strong></p>
                     <ul>
-                        <li>✅ We don't collect personal data</li>
+                        <li>✅ We don't collect personal data (names, emails, etc.)</li>
                         <li>✅ Your location stays on your device</li>
-                        <li>✅ No tracking, analytics, or ads</li>
+                        <li>⚠️ We collect crash reports and performance metrics (New Relic)</li>
+                        <li>⚠️ We track feature usage for A/B testing (Statsig)</li>
+                        <li>✅ No ads or data selling</li>
                         <li>✅ Firebase only stores public park data</li>
                         <li>✅ Offline mode caches data locally</li>
                         <li>✅ Uninstall = all data deleted</li>
