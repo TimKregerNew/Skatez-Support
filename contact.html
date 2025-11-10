@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Skatez Support - Get help, report issues, or submit feedback.">
+    <title>Contact Us - Skatez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🛹 Skatez</h1>
+        <p>Contact & Support</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Contact Section -->
+        <section>
+            <h2>Get in Touch</h2>
+            <div class="card">
+                <p>We're here to help! Whether you have questions, feedback, or need technical support, feel free to reach out.</p>
+
+                <h3>📧 Email Support</h3>
+                <p><strong>Email:</strong> <a href="mailto:TimKreger@gmail.com">TimKreger@gmail.com</a></p>
+                <p><strong>Response Time:</strong> Usually within 24-48 hours</p>
+                <p><strong>Hours:</strong> Monday - Friday, 9 AM - 5 PM AEST</p>
+            </div>
+        </section>
+
+        <!-- What We Can Help With -->
+        <section>
+            <h2>How Can We Help?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">🐛</div>
+                    <h3>Report Bugs</h3>
+                    <p>App crashes, errors, or unexpected behavior? Let us know so we can fix it.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📍</div>
+                    <h3>Park Information</h3>
+                    <p>Report incorrect data, missing parks, or suggest updates to existing information.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">💡</div>
+                    <h3>Feature Requests</h3>
+                    <p>Have an idea for a new feature? We'd love to hear your suggestions!</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">📸</div>
+                    <h3>Submit Photos</h3>
+                    <p>Have great photos of a skate park? Share them with the community!</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">❓</div>
+                    <h3>General Questions</h3>
+                    <p>Questions about features, privacy, or how the app works?</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="icon">🎯</div>
+                    <h3>Technical Support</h3>
+                    <p>Need help with location services, offline mode, or other technical issues?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Email Form (Mailto) -->
+        <section>
+            <h2>Send Us a Message</h2>
+            <div class="card">
+                <p>Click the button below to open your email client, or manually email us at <a href="mailto:TimKreger@gmail.com">TimKreger@gmail.com</a></p>
+                
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label>What would you like to contact us about?</label>
+                        <select id="topic" style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem;">
+                            <option value="bug">🐛 Report a Bug</option>
+                            <option value="park">📍 Park Information Issue</option>
+                            <option value="feature">💡 Feature Request</option>
+                            <option value="photo">📸 Submit Photos</option>
+                            <option value="question">❓ General Question</option>
+                            <option value="support">🎯 Technical Support</option>
+                            <option value="other">✉️ Other</option>
+                        </select>
+                    </div>
+
+                    <a href="mailto:TimKreger@gmail.com?subject=Skatez Support Request" class="btn" style="margin-top: 1rem;">
+                        Open Email Client
+                    </a>
+                </div>
+
+                <p style="margin-top: 1.5rem; font-size: 0.9rem; color: #666;">
+                    <strong>Tip:</strong> When reporting bugs, please include your iOS version, device model, and steps to reproduce the issue.
+                </p>
+            </div>
+        </section>
+
+        <!-- FAQ Quick Links -->
+        <section>
+            <h2>Quick Answers</h2>
+            <div class="card">
+                <p>Looking for quick answers? Check our FAQ first:</p>
+                <ul style="margin-top: 1rem;">
+                    <li><a href="index.html#faq">Is Skatez free?</a></li>
+                    <li><a href="index.html#faq">Can I use the app offline?</a></li>
+                    <li><a href="index.html#faq">How do I add a new park?</a></li>
+                    <li><a href="privacy.html">Does the app track my location?</a></li>
+                    <li><a href="index.html#faq">What iOS version do I need?</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Report Issues Directly -->
+        <section>
+            <h2>Common Issues</h2>
+
+            <div class="faq-item">
+                <h4>App won't load parks</h4>
+                <p><strong>Solutions:</strong></p>
+                <ul>
+                    <li>Check your internet connection</li>
+                    <li>Force close and restart the app</li>
+                    <li>Make sure you're not in Airplane Mode</li>
+                    <li>Try toggling WiFi off and on</li>
+                </ul>
+                <p>If still not working, email us with your iOS version and device model.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Location services not working</h4>
+                <p><strong>Solutions:</strong></p>
+                <ul>
+                    <li>Go to iOS Settings → Privacy & Security → Location Services</li>
+                    <li>Make sure Location Services is ON</li>
+                    <li>Find Skatez in the list and set to "While Using the App"</li>
+                    <li>Restart the app</li>
+                </ul>
+            </div>
+
+            <div class="faq-item">
+                <h4>Distance showing as "Unknown"</h4>
+                <p>This means location permission hasn't been granted. Go to Settings → Skatez → Location and enable "While Using the App".</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Photos not loading</h4>
+                <p>Photos require an internet connection. If you're offline, you can still see park details and coordinates, but images won't load.</p>
+            </div>
+
+            <div class="faq-item">
+                <h4>Incorrect park information</h4>
+                <p>Please email us at <a href="mailto:TimKreger@gmail.com">TimKreger@gmail.com</a> with:</p>
+                <ul>
+                    <li>Park name</li>
+                    <li>What's incorrect</li>
+                    <li>Correct information (if known)</li>
+                    <li>Photos (if relevant)</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Social / Community -->
+        <section>
+            <h2>Community</h2>
+            <div class="card">
+                <p>Join the Skatez community! (Links coming soon)</p>
+                <ul>
+                    <li>🐦 <strong>Twitter:</strong> @skatezapp (coming soon)</li>
+                    <li>📘 <strong>Instagram:</strong> @skatezapp (coming soon)</li>
+                    <li>💬 <strong>Discord:</strong> Community server (coming soon)</li>
+                </ul>
+                <p>For now, the best way to reach us is via email: <a href="mailto:TimKreger@gmail.com">TimKreger@gmail.com</a></p>
+            </div>
+        </section>
+
+        <!-- Response Time -->
+        <section>
+            <h2>What to Expect</h2>
+            <div class="card">
+                <h3>⏱️ Response Times</h3>
+                <ul>
+                    <li><strong>Bug reports:</strong> 24-48 hours</li>
+                    <li><strong>Technical support:</strong> 24-48 hours</li>
+                    <li><strong>General inquiries:</strong> 48-72 hours</li>
+                    <li><strong>Feature requests:</strong> We read all of them! No ETA on implementation</li>
+                </ul>
+
+                <h3>📧 When Contacting Us, Include:</h3>
+                <ul>
+                    <li><strong>Device:</strong> iPhone model (e.g., iPhone 14 Pro)</li>
+                    <li><strong>iOS Version:</strong> Settings → General → About → iOS Version</li>
+                    <li><strong>App Version:</strong> Settings → Skatez → Version</li>
+                    <li><strong>Description:</strong> Clear explanation of issue/question</li>
+                    <li><strong>Screenshots:</strong> If reporting a visual bug</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Skatez. All rights reserved.</p>
+        <p>
+            <a href="index.html">Home</a> | 
+            <a href="privacy.html">Privacy Policy</a> | 
+            <a href="terms.html">Terms of Service</a>
+        </p>
+    </footer>
+
+    <script>
+        // Update email subject based on selected topic
+        document.getElementById('topic').addEventListener('change', function() {
+            const topics = {
+                'bug': '🐛 Bug Report',
+                'park': '📍 Park Information Issue',
+                'feature': '💡 Feature Request',
+                'photo': '📸 Photo Submission',
+                'question': '❓ General Question',
+                'support': '🎯 Technical Support',
+                'other': '✉️ Skatez Inquiry'
+            };
+            const subject = topics[this.value] || 'Skatez Support Request';
+            const mailtoLink = `mailto:TimKreger@gmail.com?subject=${encodeURIComponent(subject)}`;
+            document.querySelector('.btn[href^="mailto"]').href = mailtoLink;
+        });
+    </script>
+</body>
+</html>
+
